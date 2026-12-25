@@ -1,5 +1,7 @@
 # Đúng Chưa? Remote MCP Server (`app.dungchua/dungchua`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-venkork-dungchua-mcp-e77b4ce9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-venkork-dungchua-mcp-e77b4ce9)
+
 Hosted **Streamable HTTP** Model Context Protocol (MCP) server for Vietnamese tone pitch-contour guides, acoustic DSP recording gate evaluation, and factual product discovery on [Đúng Chưa?](https://dungchua.app).
 
 - **Remote MCP Endpoint:** `https://dungchua.app/api/mcp`
